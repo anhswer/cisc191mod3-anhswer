@@ -1,5 +1,6 @@
 package edu.sdccd.cisc191;
 
+// didnt work without import
 import java.util.Objects;
 
 class Rectangle extends Shape implements Measurable {
